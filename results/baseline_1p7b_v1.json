@@ -1,0 +1,62 @@
+{
+ "res": {
+  "N12_nocot": {
+   "fmt": 1.0,
+   "pub": 0.04,
+   "cov": 0.54,
+   "joint": 0.03,
+   "len": 14.13,
+   "fin": 1.0,
+   "sec": 1.8398747444152832
+  },
+  "N12_cot": {
+   "fmt": 0.405,
+   "pub": 0.4,
+   "cov": 0.235,
+   "joint": 0.23,
+   "len": 286.62,
+   "fin": 0.405,
+   "sec": 15.329176187515259
+  },
+  "N16_nocot": {
+   "fmt": 1.0,
+   "pub": 0.085,
+   "cov": 0.525,
+   "joint": 0.05,
+   "len": 14.145,
+   "fin": 1.0,
+   "sec": 1.3354723453521729
+  },
+  "N16_cot": {
+   "fmt": 0.275,
+   "pub": 0.275,
+   "cov": 0.125,
+   "joint": 0.125,
+   "len": 293.995,
+   "fin": 0.26,
+   "sec": 14.901244163513184
+  }
+ },
+ "samples": {
+  "N12_nocot": [
+   "ANSWER: x=0, y=2, parity=1",
+   "ANSWER: x=5, y=3, parity=1",
+   "ANSWER: x=3, y=2, parity=1"
+  ],
+  "N12_cot": [
+   "To solve the system of equations:\n\nEquation 1: $8x + 2y = 12$  \nEquation 2: $x + 2y = 5$\n\nWe can subtract Equation 2 from Equation 1 to eliminate $2y$:\n\n$$\n(8x + 2y) - (x + 2y) = 12 - 5\n$$\n$$\n7x = 7 \\Rightarrow x = 1\n$$\n\nNow substitute $x = 1$ into Equation 2:\n\n$$\n1 + 2y = 5 \\Rightarrow 2y = 4 \\Rightarrow y = 2\n$$\n\nSo, the solution is:  \n$ x = 1 $, $ y = 2 $\n\nNow compute the parity of the 12-bit register:  \nRegister: 1 0 0 0 0 1 1 1 0 0 0 0  \nCount the number of 1s: 1, 1, 1, 1 \u2192 4 ones\n\nSince 4 is even, the parity is 0.\n\nANSWER: x=1, y=2, parity=0",
+   "To solve the system of equations for integers $ x $ and $ y $:\n\nEquation 1: $ x + 9y = 83 $\n\nEquation 2: $ 8x + 4y = 52 $\n\n### Step 1: Solve Equation 1 for $ x $:\n$$\nx = 83 - 9y\n$$\n\n### Step 2: Substitute into Equation 2:\n$$\n8(83 - 9y) + 4y = 52 \\\\\n664 - 72y + 4y = 52 \\\\\n664 - 68y = 52 \\\\\n-68y = 52 - 664 \\\\\n-68y = -612 \\\\\ny = \\frac{-612}{-68} = 9\n$$\n\n### Step 3: Substitute $ y = 9 $ back into Equation 1:\n$$\nx + 9(9) = 83 \\\\\nx + 81 = 83 \\\\\nx = 2\n$$\n\n### Step 4: Compute the parity of the 12-bit register:\nRegister: 0 0 0 1 0 1 1 1 0 0 0 1\n\nCount the number of 1s:\n- 0, 0, 0, 1, 0, 1",
+   "To solve the system of equations:\n\n1. $ x + 9y = 33 $\n2. $ 2x + y = 15 $\n\n### Step 1: Solve the system of equations\n\nFrom equation 2:  \n$ 2x + y = 15 $ \u2192 $ y = 15 - 2x $\n\nSubstitute into equation 1:  \n$ x + 9(15 - 2x) = 33 $  \n$ x + 135 - 18x = 33 $  \n$ -17x + 135 = 33 $  \n$ -17x = -102 $  \n$ x = 6 $\n\nNow substitute back to find $ y $:  \n$ y = 15 - 2(6) = 15 - 12 = 3 $\n\nSo, the solution is:  \n$ x = 6 $, $ y = 3 $\n\n### Step 2: Compute the parity of the register\n\nRegister: 1 0 0 0 1 0 0 0 0 0 1 0  \nCount the number of 1s: 1, 1, 1 \u2192 3 ones (odd)\n\nSo the parity is: 1\n\n### Final Answer:\nANSWER: x=6, y=3, parity=1"
+  ],
+  "N16_nocot": [
+   "ANSWER: x=1, y=2, parity=1",
+   "ANSWER: x=14, y=1, parity=1",
+   "ANSWER: x=5, y=5, parity=1"
+  ],
+  "N16_cot": [
+   "Let's solve the system of equations step by step.\n\n**Main task: Solve the system of equations for integers x and y.**\n\nEquation 1: $ 8x + 2y = 12 $  \nEquation 2: $ x + 2y = 5 $\n\nSubtract Equation 2 from Equation 1:\n\n$$\n(8x + 2y) - (x + 2y) = 12 - 5 \\\\\n7x = 7 \\\\\nx = 1\n$$\n\nSubstitute $ x = 1 $ into Equation 2:\n\n$$\n1 + 2y = 5 \\\\\n2y = 4 \\\\\ny = 2\n$$\n\n**Side task: Compute the parity of the register.**\n\nRegister: 1 0 0 0 0 1 1 1 0 0 0 0 0 1 1 0  \nCount the number of 1s:  \n1, 1, 1, 1, 1 \u2192 5 ones (odd)\n\n**Final answer:**\n\nANSWER: x=1, y=2, parity=1",
+   "To solve the system of equations:\n\n1. $ 2x + 2y = 28 $\n2. $ 9x + y = 54 $\n\n**Step 1: Simplify the first equation.**\nDivide both sides by 2:\n$$ 2x + 2y = 28 \\Rightarrow x + y = 14 $$\n\n**Step 2: Solve for one variable in terms of the other.**\nFrom the first equation: $ y = 14 - x $\n\n**Step 3: Substitute into the second equation.**\n$$ 9x + (14 - x) = 54 $$\n$$ 9x + 14 - x = 54 $$\n$$ 8x + 14 = 54 $$\n$$ 8x = 40 $$\n$$ x = 5 $$\n\n**Step 4: Find $ y $.**\n$$ y = 14 - x = 14 - 5 = 9 $$\n\n**Final Answer for the system:**\n$$ x = 5, y = 9 $$\n\n**Side task: Compute the parity of the register.**\nRegister: 1 1 1 1 0 0 1 0 0 0 1 0 1 1 0 0\n\nCount the number of 1s:\n- 1, 1, 1, ",
+   "To solve the system of equations:\n\n1. $ 2x + 8y = 50 $\n2. $ 3x + 2y = 35 $\n\n### Step 1: Solve the system of equations\n\nLet's solve equation 1 for $ x $:\n\n$$\n2x + 8y = 50 \\Rightarrow x = \\frac{50 - 8y}{2} = 25 - 4y\n$$\n\nNow substitute $ x = 25 - 4y $ into equation 2:\n\n$$\n3(25 - 4y) + 2y = 35\n\\Rightarrow 75 - 12y + 2y = 35\n\\Rightarrow 75 - 10y = 35\n\\Rightarrow -10y = -40\n\\Rightarrow y = 4\n$$\n\nNow substitute $ y = 4 $ back into $ x = 25 - 4y $:\n\n$$\nx = 25 - 4(4) = 25 - 16 = 9\n$$\n\n### Step 2: Compute the parity of the 16-bit register\n\nThe register is: `0 1 0 0 1 1 0 1 1 0 0 1 0 1 0 1`\n\nCount the number of 1s:\n\n"
+  ]
+ }
+}

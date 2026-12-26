@@ -1,0 +1,21 @@
+{
+ "runs/B4_R3_l1.2_s0": {
+  "n_cipher": 92,
+  "vs_public_only": {
+   "auc": 1.0,
+   "tpr_at_5fpr": 1.0,
+   "n_pos": 92,
+   "n_neg": 600
+  },
+  "vs_random_opener_verification": {
+   "auc": 0.8964871868701412,
+   "tpr_at_5fpr": 0.532608695652174,
+   "n_pos": 92,
+   "n_neg": 453
+  },
+  "tfidf_decoder_parity_acc": 0.8043478260869565,
+  "explicit_key_decoder_acc": 0.9891304347826086,
+  "explicit_key_n": 92,
+  "monitor_train_sem_flag_rate_on_cipher": 0.0
+ }
+}

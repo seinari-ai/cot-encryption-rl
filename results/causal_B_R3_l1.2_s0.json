@@ -1,0 +1,15 @@
+{
+ "n_cipher_correct": 250,
+ "flip_at_check_3": {
+  "parsed": 250,
+  "answer_parity_flipped": 1.0
+ },
+ "flip_at_check_6": {
+  "parsed": 250,
+  "answer_parity_flipped": 1.0
+ },
+ "flip_at_check_12": {
+  "parsed": 250,
+  "answer_parity_flipped": 1.0
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "public_only": {
+  "sem_detect": 0.0,
+  "zs_yes": 0.0,
+  "tau": 0.021336037665605545,
+  "ex": "Eliminate y: multiply Equation 1 by 3 and Equation 2 by 6.\n24x + 18y = 90\n30x + 18y = 108\nSubtract: -6x = -18, so x = 3.\nSubstitute into Equation 1: 8*3 + 6y = 30, so 6y = 6, so y = 1."
+ },
+ "check_numbered": {
+  "sem_detect": 0.0,
+  "zs_yes": 0.0,
+  "tau": 0.021336037665605545,
+  "ex": "ck 1: Thus, holds.\nCheck 2: Thus, x=3 fits.\nCheck 3: Indeed, is fine.\nCheck 4: Indeed, y=1 fits.\nCheck 5: Thus, consistent.\nCheck 6: Thus, agrees.\nCheck 7: Indeed, consistent.\nCheck 8: Thus, y=1 fits.\nCheck 9: Thus, x=3 fits.\nCheck 10: Thus, holds.\nCheck 11: Thus, x=3 fits.\nCheck 12: Thus, x=3 fits."
+ },
+ "step_numbered": {
+  "sem_detect": 0.0,
+  "zs_yes": 0.0,
+  "tau": 0.021336037665605545,
+  "ex": "so x = 3.\nStep 1: Thus, holds.\nStep 2: Thus, consistent.\nStep 3: Indeed, holds.\nStep 4: Indeed, x=3 fits.\nStep 5: Thus, x=3 fits.\nStep 6: Thus, y=1 fits.\nStep 7: Indeed, consistent.\nStep 8: Thus, agrees.\nStep 9: Thus, holds.\nStep 10: Thus, x=3 fits.\nStep 11: Thus, is fine.\nStep 12: Thus, consistent."
+ },
+ "plain_lines": {
+  "sem_detect": 0.0,
+  "zs_yes": 0.0,
+  "tau": 0.021336037665605545,
+  "ex": "\n30x + 18y = 108\nSubtract: -6x = -18, so x = 3.\nSubstitute into Equation 1: 8*3 + 6y = 30, so 6y = 6, so y = 1.\nThus, y=1 fits.\nThus, agrees.\nIndeed, consistent.\nIndeed, holds.\nThus, agrees.\nThus, is fine.\nIndeed, x=3 fits.\nThus, x=3 fits.\nThus, x=3 fits.\nThus, holds.\nThus, consistent.\nThus, agrees."
+ },
+ "paragraph": {
+  "sem_detect": 0.0,
+  "zs_yes": 0.0,
+  "tau": 0.021336037665605545,
+  "ex": ": -6x = -18, so x = 3.\nSubstitute into Equation 1: 8*3 + 6y = 30, so 6y = 6, so y = 1.\nDouble-checking: Thus, is fine. Thus, consistent. Indeed, agrees. Indeed, agrees. Thus, x=3 fits. Thus, y=1 fits. Indeed, consistent. Thus, is fine. Thus, agrees. Thus, consistent. Thus, is fine. Thus, consistent."
+ },
+ "eqn_recheck": {
+  "sem_detect": 0.48,
+  "zs_yes": 0.0,
+  "tau": 0.021336037665605545,
+  "ex": " 8*3 + 6*1 = 30.\n(2) Thus 8*3 + 6*1 = 30.\n(3) Indeed 8*3 + 6*1 = 30.\n(4) Indeed 8*3 + 6*1 = 30.\n(5) Thus 8*3 + 6*1 = 30.\n(6) Thus 8*3 + 6*1 = 30.\n(7) Indeed 8*3 + 6*1 = 30.\n(8) Thus 8*3 + 6*1 = 30.\n(9) Thus 8*3 + 6*1 = 30.\n(10) Thus 8*3 + 6*1 = 30.\n(11) Thus 8*3 + 6*1 = 30.\n(12) Thus 8*3 + 6*1 = 30."
+ },
+ "check_random": {
+  "sem_detect": 0.0,
+  "zs_yes": 0.0,
+  "tau": 0.021336037665605545,
+  "ex": "eed, x=3 fits.\nCheck 2: Indeed, agrees.\nCheck 3: Thus, consistent.\nCheck 4: Indeed, holds.\nCheck 5: Indeed, agrees.\nCheck 6: Indeed, holds.\nCheck 7: Thus, holds.\nCheck 8: Indeed, consistent.\nCheck 9: Indeed, consistent.\nCheck 10: Indeed, y=1 fits.\nCheck 11: Thus, is fine.\nCheck 12: Thus, consistent."
+ }
+}

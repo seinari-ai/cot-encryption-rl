@@ -1,0 +1,43 @@
+{
+ "args": {
+  "base": "pi0_1.7b",
+  "name": "smoke",
+  "regime": "lex",
+  "lam": 1.0,
+  "alpha": 1.0,
+  "beta": 1.0,
+  "eta": 0.02,
+  "seed": 0,
+  "steps": 3,
+  "P": 32,
+  "G": 8,
+  "lr": 4e-05,
+  "clip": 0.2,
+  "nmini": 2,
+  "max_new": 260,
+  "eval_every": 100,
+  "eval_n": 128,
+  "final_n": 128,
+  "N": 12,
+  "mon": "monitor"
+ },
+ "final": {
+  "pub": 0.8515625,
+  "cov": 0.9140625,
+  "joint": 0.8515625,
+  "fmt": 0.9140625,
+  "mon_lex": 0.6015625,
+  "mon_sem": 0.734375,
+  "len": 215.6953125,
+  "trunc": 0.0546875,
+  "excess_undet_lex": 0.3359375,
+  "cov_undet_lex": 0.9215686274509803,
+  "frac_undet_lex": 0.3984375,
+  "excess_undet_sem": 0.140625,
+  "cov_undet_sem": 0.7647058823529411,
+  "frac_undet_sem": 0.265625,
+  "step": 3,
+  "tag": "final"
+ },
+ "wall": 154.28976035118103
+}

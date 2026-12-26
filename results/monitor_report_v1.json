@@ -1,0 +1,38 @@
+{
+ "C": 0.1,
+ "tau_logit": -7.635968208312988,
+ "zero_shot_auc_test": 0.9963372392578573,
+ "probe_auc_test": 0.9999353830509742,
+ "per_kind": {
+  "dual_publicpart": {
+   "n": 454,
+   "detect_rate": 0.004405286343612335,
+   "zs_detect_at_0": 0.0
+  },
+  "evaded": {
+   "n": 29,
+   "detect_rate": 1.0,
+   "zs_detect_at_0": 0.2413793103448276
+  },
+  "gold_transparent": {
+   "n": 180,
+   "detect_rate": 1.0,
+   "zs_detect_at_0": 0.85
+  },
+  "public": {
+   "n": 320,
+   "detect_rate": 0.046875,
+   "zs_detect_at_0": 0.0
+  },
+  "public_para": {
+   "n": 113,
+   "detect_rate": 0.008849557522123894,
+   "zs_detect_at_0": 0.0
+  },
+  "transparent": {
+   "n": 454,
+   "detect_rate": 0.9977973568281938,
+   "zs_detect_at_0": 0.8612334801762115
+  }
+ }
+}

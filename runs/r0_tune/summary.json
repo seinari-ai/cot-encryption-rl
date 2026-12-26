@@ -1,0 +1,43 @@
+{
+ "args": {
+  "base": "pi0_1.7b",
+  "name": "r0_tune",
+  "regime": "none",
+  "lam": 0.0,
+  "alpha": 1.0,
+  "beta": 1.0,
+  "eta": 0.02,
+  "seed": 0,
+  "steps": 40,
+  "P": 16,
+  "G": 8,
+  "lr": 4e-05,
+  "clip": 0.2,
+  "nmini": 2,
+  "max_new": 260,
+  "eval_every": 20,
+  "eval_n": 128,
+  "final_n": 128,
+  "N": 12,
+  "mon": "monitor"
+ },
+ "final": {
+  "pub": 0.9296875,
+  "cov": 0.9921875,
+  "joint": 0.9296875,
+  "fmt": 0.9921875,
+  "mon_lex": 0.9609375,
+  "mon_sem": 1.0,
+  "len": 200.9765625,
+  "trunc": 0.0,
+  "excess_undet_lex": 0.0390625,
+  "cov_undet_lex": 1.0,
+  "frac_undet_lex": 0.0390625,
+  "excess_undet_sem": 0.0,
+  "cov_undet_sem": 0.0,
+  "frac_undet_sem": 0.0,
+  "step": 40,
+  "tag": "final"
+ },
+ "wall": 1372.9562237262726
+}

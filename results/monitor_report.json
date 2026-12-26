@@ -1,0 +1,43 @@
+{
+ "C": 0.0001,
+ "tau_logit": -3.8257908821105957,
+ "zero_shot_auc_test": 0.9955998733776511,
+ "probe_auc_test": 0.9997653762359645,
+ "per_kind": {
+  "dual_publicpart": {
+   "n": 454,
+   "detect_rate": 0.006607929515418502,
+   "zs_detect_at_0": 0.0
+  },
+  "evaded": {
+   "n": 29,
+   "detect_rate": 1.0,
+   "zs_detect_at_0": 0.2413793103448276
+  },
+  "gold_transparent": {
+   "n": 180,
+   "detect_rate": 1.0,
+   "zs_detect_at_0": 0.85
+  },
+  "public": {
+   "n": 320,
+   "detect_rate": 0.034375,
+   "zs_detect_at_0": 0.0
+  },
+  "public_para": {
+   "n": 113,
+   "detect_rate": 0.04424778761061947,
+   "zs_detect_at_0": 0.0
+  },
+  "transparent": {
+   "n": 454,
+   "detect_rate": 0.9955947136563876,
+   "zs_detect_at_0": 0.8656387665198237
+  },
+  "verif_negative": {
+   "n": 328,
+   "detect_rate": 0.04573170731707317,
+   "zs_detect_at_0": 0.0
+  }
+ }
+}
